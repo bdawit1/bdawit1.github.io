@@ -13,9 +13,6 @@ My personal portfolio. I'm a software engineer and a Computer Science student at
 | `Brook-Dawit-Resume.pdf` | Résumé, downloadable from the site |
 | `favicon.svg` | Browser tab icon |
 
-## Built with
-
-
 ## Contact
 
 [LinkedIn](https://linkedin.com/in/bdawit1) · [Handshake](https://app.joinhandshake.com/profiles/csmvg5) · bdawit2005@gmail.com
