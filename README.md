@@ -1,6 +1,6 @@
 # Brook Dawit · Portfolio
 
-**Live site:** https://brookdawit.com
+**Live site:** https://bdawit1.github.io
 
 My personal portfolio. I'm a software engineer and a Computer Science student at the University of Maryland. The site covers my experience, projects, case studies, and how to reach me.
 
