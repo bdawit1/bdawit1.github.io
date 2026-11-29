@@ -15,11 +15,6 @@ My personal portfolio. I'm a software engineer and a Computer Science student at
 
 ## Built with
 
-Plain HTML, CSS, and JavaScript. No framework and no build step. It's hosted on GitHub Pages, and the contact form uses [Formspree](https://formspree.io).
-
-## Updating
-
-Edit `index.html` and push to `main`. GitHub Pages redeploys in a minute or two.
 
 ## Contact
 
