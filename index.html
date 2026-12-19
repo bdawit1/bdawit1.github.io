@@ -169,6 +169,15 @@
   .stack { font-family: var(--mono); font-size: 0.8rem; color: var(--ink); }
   .figures { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); font-size: 0.88rem; color: var(--muted); }
   .figures b { font-family: var(--display); font-size: 1.15rem; color: var(--ink); margin-right: 4px; }
+  .proj-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .proj-links a {
+    display: inline-flex; align-items: center; gap: 4px; padding: 6px 13px; border-radius: 999px;
+    font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--ink);
+    border: 1px solid var(--line); background: var(--bg); transition: border-color .15s ease, color .15s ease;
+  }
+  .proj-links a:hover { border-color: var(--accent); color: var(--accent); }
+  .proj-links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .proj-links a.primary:hover { opacity: 0.9; color: #fff; }
 
   /* Beyond */
   .orgs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
@@ -389,6 +398,10 @@
             <p class="desc">Guess from a 503-player database with comparisons across 8 categories and Wikipedia lookups. The Flask backend runs in Docker with health, logging, and win-rate endpoints, and the game keeps working if the server goes down.</p>
             <div class="stack">Python · Flask · Docker · Gunicorn · JavaScript</div>
             <div class="figures"><span><b>503</b>players</span><span><b>8</b>categories</span></div>
+            <div class="proj-links">
+              <a class="primary" href="https://skretl.netlify.app" target="_blank" rel="noopener">Play the game ↗</a>
+              <a href="https://github.com/bdawit1/Skretl" target="_blank" rel="noopener">View code ↗</a>
+            </div>
           </div>
         </article>
 
@@ -400,6 +413,9 @@
             <p class="lead">Built with a team of four in 24 hours.</p>
             <p class="desc">Players pick one of 6 categories and a difficulty, then solve an AI-generated puzzle in 2 minutes with up to three AI hints.</p>
             <div class="stack">React · TypeScript · CSS</div>
+            <div class="proj-links">
+              <a href="https://github.com/bdawit1/AIPUZZLEGAME" target="_blank" rel="noopener">View code ↗</a>
+            </div>
           </div>
         </article>
       </div>
